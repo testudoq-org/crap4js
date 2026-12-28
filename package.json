@@ -55,7 +55,7 @@
     "node": ">=22.18.0"
   },
   "dependencies": {
-    "@babel/parser": "^8.0",
+    "@babel/parser": "^8.1",
     "@babel/traverse": "^8.0",
     "commander": "^15",
     "globby": "^16"
